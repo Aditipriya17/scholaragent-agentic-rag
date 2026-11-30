@@ -1,0 +1,12 @@
+langgraph
+langchain
+sentence-transformers
+rank-bm25
+faiss-cpu
+chromadb
+pymupdf
+transformers
+ragas
+fastapi
+uvicorn
+streamlit
