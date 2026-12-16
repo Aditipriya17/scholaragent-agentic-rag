@@ -1,4 +1,4 @@
-"""Streamlit interface for asking research questions (Phase-II)."""
+"""Streamlit interface for asking research questions."""
 
 if __name__ == "__main__":
-    raise SystemExit("Implementation planned for Phase-II")
+    raise SystemExit("Implementation planned")

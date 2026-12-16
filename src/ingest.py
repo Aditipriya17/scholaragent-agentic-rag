@@ -1,4 +1,4 @@
-"""Parse PDFs, create section-aware chunks with metadata, build BM25 + vector indexes (Phase-II)."""
+"""Parse PDFs, create section-aware chunks with metadata, build BM25 + vector indexes."""
 
 
 def ingest(pdf_dir, index_dir):

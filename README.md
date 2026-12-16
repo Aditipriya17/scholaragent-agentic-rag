@@ -1,8 +1,8 @@
 # ScholarAgent: An Agentic RAG Framework for Trustworthy Research Assistance
 
-**M.Tech major project (AI & ML)** · Author: Aditi Priya
+**Author:** Aditi Priya
 
-> **Status:** Phase I (research, architecture and evaluation plan) is complete. The code in `src/` is a skeleton; the working system will be built in Phase II. No results are reported yet.
+> **Status:** The design stage (research, architecture and evaluation plan) is complete. The code in `src/` is a skeleton; the working system will be built in the next stage. No results are reported yet.
 
 ## Overview
 LLMs answer research questions fluently but hallucinate facts and citations. Naive RAG retrieves once and never checks its answer.
@@ -29,16 +29,14 @@ Python · LangGraph · Sentence-Transformers (BGE) · BM25 · FAISS / ChromaDB �
 
 ## Repository structure
 ```
-docs/        Phase-I dissertation report (PDF + Word)
-presentation/ Phase-I slides
-assets/      Figures used in the report
-src/         Code skeleton for Phase II
+assets/      Architecture diagrams and figures
+src/         Code skeleton for the implementation stage
 requirements.txt
 ```
 
 ## Status
-- [x] Phase-I: literature review, gap analysis, architecture and evaluation design
-- [ ] Phase-II: ingestion, baselines, agents + verifier loop, benchmarks, web demo
+- [x] Design: literature review, gap analysis, architecture and evaluation design
+- [ ] Implementation: ingestion, baselines, agents + verifier loop, benchmarks, web demo
 
 ## Key references
 - Lewis et al., *Retrieval-augmented generation for knowledge-intensive NLP tasks*, NeurIPS 2020.

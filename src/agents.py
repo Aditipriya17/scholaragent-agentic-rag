@@ -1,4 +1,4 @@
-"""Planner, Retriever, Reasoner and Verifier agents wired as a LangGraph state graph (Phase-II)."""
+"""Planner, Retriever, Reasoner and Verifier agents wired as a LangGraph state graph."""
 
 
 def build_graph():
