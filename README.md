@@ -1,12 +1,12 @@
 # ScholarAgent: An Agentic RAG Framework for Trustworthy Research Assistance
 
-**M.Tech CSE (AI & ML) – Major Project Phase-I (MTCSAIML303P)**
-Kalinga University, Atal Nagar (C.G.) · Session July 2026 – December 2026
-**Author:** Aditi Priya (Roll No. 26125080)
+**M.Tech major project, Kalinga University** · Author: Aditi Priya
+
+> **Status:** Phase I (research, architecture and evaluation plan) is complete. The code in `src/` is a skeleton; the working system will be built in Phase II. No results are reported yet.
 
 ## Overview
 LLMs answer research questions fluently but hallucinate facts and citations. Naive RAG retrieves once and never checks its answer.
-**ScholarAgent** is a multi-agent RAG system that plans, retrieves, reasons and **verifies every claim against its cited source**.
+**ScholarAgent** is designed as a multi-agent RAG system that plans, retrieves, reasons and **checks each claim against its cited source**.
 
 | Agent | Role |
 |---|---|
@@ -17,21 +17,22 @@ LLMs answer research questions fluently but hallucinate facts and citations. Nai
 
 ![Architecture](assets/architecture.png)
 
-## Data and benchmarks
+## Planned data and benchmarks
 Open-access AI/ML papers (arXiv / Semantic Scholar) · QASPER · HotpotQA · SciFact · custom research-question set.
 
-## Evaluation
+## Planned evaluation
 Recall@k, MRR, nDCG · RAGAS faithfulness, answer relevance, context precision · citation precision/recall · hallucination rate · latency and cost.
 Baselines: LLM-only, naive RAG, advanced (hybrid + re-rank) RAG.
 
-## Tech stack
+## Planned tech stack
 Python · LangGraph · Sentence-Transformers (BGE) · BM25 · FAISS / ChromaDB · cross-encoder re-ranker · DeBERTa NLI · GROBID / PyMuPDF · open-weight LLMs (Ollama / vLLM) · FastAPI · Streamlit
 
 ## Repository structure
 ```
 docs/        Phase-I dissertation report (PDF + Word)
+presentation/ Phase-I slides
 assets/      Figures used in the report
-src/         Source code (implementation in Phase-II)
+src/         Code skeleton for Phase II
 requirements.txt
 ```
 
