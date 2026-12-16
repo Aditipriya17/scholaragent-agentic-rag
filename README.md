@@ -41,3 +41,7 @@ requirements.txt
 ## Key references
 - Lewis et al., *Retrieval-augmented generation for knowledge-intensive NLP tasks*, NeurIPS 2020.
 - Yao et al., *ReAct*, ICLR 2023 · Asai et al., *Self-RAG*, ICLR 2024 · Es et al., *RAGAS*, EACL 2024.
+
+## Contact
+
+Aditi Priya · [aditipriya@myyahoo.com](mailto:aditipriya@myyahoo.com)
