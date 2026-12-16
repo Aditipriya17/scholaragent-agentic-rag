@@ -1,6 +1,6 @@
 # ScholarAgent: An Agentic RAG Framework for Trustworthy Research Assistance
 
-**M.Tech major project, Kalinga University** · Author: Aditi Priya
+**M.Tech major project (AI & ML)** · Author: Aditi Priya
 
 > **Status:** Phase I (research, architecture and evaluation plan) is complete. The code in `src/` is a skeleton; the working system will be built in Phase II. No results are reported yet.
 
